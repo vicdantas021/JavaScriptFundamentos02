@@ -61,8 +61,14 @@
 // }
 // console.log(`Soma Fina e: ${soma}`)
 
-let numero =1;
-while(numero <=10){
-    console.log(numero0)
-    numero++;
-}
+// let numero =1;
+// while(numero <=10){
+//     console.log(numero0)
+//     numero++;
+// }
+
+let contador = 1;
+do {
+    console.log(contador);
+    contador ++;
+} while (contador <=3)
