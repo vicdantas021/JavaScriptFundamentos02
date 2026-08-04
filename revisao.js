@@ -21,3 +21,11 @@ console.log(numero % 5); //Operadores
 // === Estritamente
 // != Diferente
 // !== Estritamente Diferente
+
+console.log(25 > 35);
+console.log(25 > 10);
+console.log(25 < 10);
+
+console.log(50 == "50");
+console.log(50 === "50");
+
